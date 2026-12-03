@@ -23,6 +23,7 @@ class AntRole(IntEnum):
     RENDER_AVATAR = 5
     VIGIA_CONTRATO = 6
     REINA_ORQUESTADORA = 7
+    ACORTADORA = 8
 
 
 class SignalType(IntEnum):
@@ -34,6 +35,7 @@ class SignalType(IntEnum):
     CONTRACT_VERDICT = 60
     SWARM_PACKAGE = 70
     KNOWLEDGE_PHEROMONE = 80
+    SHORT_LINK = 90
     ALERT = 99
 
 
